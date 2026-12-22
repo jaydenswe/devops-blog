@@ -1,6 +1,9 @@
 # Operating system files
 .DS_Store
 
+# Editor-specific configuration
+.vscode/
+
 # Dependencies
 node_modules/
 
